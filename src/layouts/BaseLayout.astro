@@ -1,0 +1,72 @@
+---
+import "../styles/global.css";
+import BrandMark from "../components/BrandMark.astro";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "embra — A reactive foundation for AI agents to build reliable software",
+  description = "Explicit lifecycle scopes, lazy signals, native DOM views, and deterministic leak checks across browsers, Node, Workers, and React.",
+} = Astro.props;
+
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
+const ogImageUrl = new URL("/og.svg", Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#151312">
+    <title>{title}</title>
+    <meta name="description" content={description}>
+    <link rel="canonical" href={canonicalUrl}>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content={title}>
+    <meta property="og:description" content={description}>
+    <meta property="og:url" content={canonicalUrl}>
+    <meta property="og:image" content={ogImageUrl}>
+    <meta name="twitter:card" content="summary_large_image">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell topbar-inner">
+        <a class="brand-link" href="/">
+          <BrandMark name="embra" size={20} />
+          <span>embra</span>
+        </a>
+
+        <nav class="topbar-nav" aria-label="Primary">
+          <a class="topbar-link" href="/embra/">Docs</a>
+          <a class="topbar-link" href="/#benchmarks">Benchmarks</a>
+          <a class="topbar-link" href="https://github.com/embrajs/embra" rel="noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="footer">
+      <div class="shell footer-inner">
+        <span>MIT &copy; embrajs</span>
+        <div class="footer-links">
+          <a class="footer-link" href="/embra/">API Reference</a>
+          <a class="footer-link" href="https://github.com/embrajs/benchmarks" rel="noreferrer">
+            Benchmarks
+          </a>
+          <a class="footer-link" href="https://www.npmjs.com/package/embra" rel="noreferrer">npm</a>
+          <a class="footer-link" href="https://github.com/embrajs" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

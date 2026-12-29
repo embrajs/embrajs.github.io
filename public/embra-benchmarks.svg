@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="922" viewBox="0 0 960 922" role="img" aria-label="Reactivity, Events, and DOM Benchmarks (embra@0.1.0-rc.3)">
+  <rect x="0.5" y="0.5" width="959" height="921" rx="8" fill="#151312" stroke="#26211E"/>
+
+  <!-- Header -->
+  <g transform="translate(36, 20) scale(0.28)">
+    <path fill="#FB4A1B" fill-rule="evenodd" d="M92 50A42 42 0 1 0 8 50A42 42 0 1 0 92 50ZM51.57 16.44A33.6 33.6 0 1 1 16.44 51.57A1.5 1.5 0 0 1 17.94 50H23.34A1.5 1.5 0 0 1 24.84 51.42A25.2 25.2 0 1 0 51.42 24.84A1.5 1.5 0 0 1 50 23.34V17.94A1.5 1.5 0 0 1 51.57 16.44ZM51.65 33.28A16.8 16.8 0 0 1 51.65 66.72A1.5 1.5 0 0 1 50 65.23V59.79A1.5 1.5 0 0 1 51.27 58.3A8.4 8.4 0 0 0 51.27 41.7A1.5 1.5 0 0 1 50 40.21V34.77A1.5 1.5 0 0 1 51.65 33.28Z"/>
+  </g>
+  <text x="72" y="33" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="-0.02em" fill="#FDF9F5">Reactivity, Events &amp; DOM Benchmarks</text>
+  <text x="72" y="48.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#91877F">Speed, size, memory, and capabilities</text>
+  <text x="924" y="33" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" fill="#B8AFA8">embra@0.1.0-rc.3</text>
+  <line x1="36" y1="68" x2="924" y2="68" stroke="#262220" stroke-width="1"/>
+
+  <!-- Section 1: Reactivity -->
+  <text x="36" y="98" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FDF9F5">Reactivity</text>
+  <g transform="translate(787, 94.5)">
+      <circle cx="0" cy="0" r="3" fill="#3EB480"/>
+      <text x="8" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6B635C">Pass</text>
+      <path d="M46 -2.6L51.2 2.6M51.2 -2.6L46 2.6" stroke="#F55344" stroke-width="1.4" stroke-linecap="round"/>
+      <text x="58" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6B635C">Fail</text>
+      <line x1="92" y1="0" x2="99" y2="0" stroke="#3D3632" stroke-width="1.2"/>
+      <text x="106" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="9.5" fill="#6B635C">No API</text>
+    </g>
+  <text x="36" y="122" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">LIBRARY</text>
+  <text x="142" y="122" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">PROPAGATION ↑</text>
+  <text x="246" y="122" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">CORE SIZE ↓</text>
+  <text x="350" y="122" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">MEMORY ↓</text>
+  <line x1="488" y1="113" x2="488" y2="357" stroke="#1D1A18" stroke-width="1"/>
+  <line x1="36" y1="130" x2="924" y2="130" stroke="#262220" stroke-width="1"/>
+  <text x="510" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">LAZY</text>
+  <text x="560" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">CYCLE</text>
+  <text x="610" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">RECOVERY</text>
+  <text x="660" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">BATCH</text>
+  <text x="710" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">MICROTASK</text>
+  <text x="760" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">SCOPE</text>
+  <text x="810" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">SCOPE GC</text>
+  <text x="860" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">IDLE GC</text>
+  <text x="910" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">PROXY</text>
+  <text x="36" y="158.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FDF9F5">embra</text>
+  <text x="142" y="154" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FDF9F5">1.00×</text>
+  <rect x="142.0" y="160.5" width="88.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="142.0" y="160.5" width="88.0" height="4.5" rx="2.3" fill="#3EB480"/>
+  <text x="246" y="154" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">2.50 kB</text>
+  <rect x="246.0" y="160.5" width="88.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="246.0" y="160.5" width="18.6" height="4.5" rx="2.3" fill="#635B54"/>
+  <text x="350" y="154" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FDF9F5">64 B</text>
+  <text x="470" y="154" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#6B635C">82 B alloc</text>
+  <rect x="350.0" y="160.5" width="120.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="350.0" y="160.5" width="29.3" height="4.5" rx="2.3" fill="#3EB480"/>
+  <circle cx="510" cy="155.5" r="3.5" fill="#3EB480"/>
+  <circle cx="560" cy="155.5" r="3.5" fill="#3EB480"/>
+  <circle cx="610" cy="155.5" r="3.5" fill="#3EB480"/>
+  <circle cx="660" cy="155.5" r="3.5" fill="#3EB480"/>
+  <circle cx="710" cy="155.5" r="3.5" fill="#3EB480"/>
+  <circle cx="760" cy="155.5" r="3.5" fill="#3EB480"/>
+  <circle cx="810" cy="155.5" r="3.5" fill="#3EB480"/>
+  <circle cx="860" cy="155.5" r="3.5" fill="#3EB480"/>
+  <line x1="906.5" y1="155.5" x2="913.5" y2="155.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="36" y1="174.5" x2="924" y2="174.5" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="196.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B8AFA8">alien-signals</text>
+  <text x="142" y="192" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FDF9F5">0.99×</text>
+  <rect x="142.0" y="198.5" width="88.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="142.0" y="198.5" width="87.0" height="4.5" rx="2.3" fill="#3EB480"/>
+  <text x="246" y="192" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FDF9F5">1.70 kB</text>
+  <rect x="246.0" y="198.5" width="88.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="246.0" y="198.5" width="12.7" height="4.5" rx="2.3" fill="#3EB480"/>
+  <text x="350" y="192" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">112 B</text>
+  <text x="470" y="192" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#F55344">4.1 kB alloc</text>
+  <rect x="350.0" y="198.5" width="120.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="350.0" y="198.5" width="50.9" height="4.5" rx="2.3" fill="#635B54"/>
+  <circle cx="510" cy="193.5" r="3.5" fill="#3EB480"/>
+  <path d="M556.9 190.4L563.1 196.6M563.1 190.4L556.9 196.6" stroke="#F55344" stroke-width="1.45" stroke-linecap="round"/>
+  <path d="M606.9 190.4L613.1 196.6M613.1 190.4L606.9 196.6" stroke="#F55344" stroke-width="1.45" stroke-linecap="round"/>
+  <circle cx="660" cy="193.5" r="3.5" fill="#3EB480"/>
+  <line x1="706.5" y1="193.5" x2="713.5" y2="193.5" stroke="#3D3632" stroke-width="1.15"/>
+  <circle cx="760" cy="193.5" r="3.5" fill="#3EB480"/>
+  <circle cx="810" cy="193.5" r="3.5" fill="#3EB480"/>
+  <path d="M856.9 190.4L863.1 196.6M863.1 190.4L856.9 196.6" stroke="#F55344" stroke-width="1.45" stroke-linecap="round"/>
+  <line x1="906.5" y1="193.5" x2="913.5" y2="193.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="36" y1="212.5" x2="924" y2="212.5" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="234.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B8AFA8">@preact/signals</text>
+  <text x="142" y="230" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">0.68×</text>
+  <rect x="142.0" y="236.5" width="88.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="142.0" y="236.5" width="59.5" height="4.5" rx="2.3" fill="#635B54"/>
+  <text x="246" y="230" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FDF9F5">1.66 kB</text>
+  <rect x="246.0" y="236.5" width="88.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="246.0" y="236.5" width="12.4" height="4.5" rx="2.3" fill="#3EB480"/>
+  <text x="350" y="230" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">88 B</text>
+  <text x="470" y="230" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#6B635C">88 B alloc</text>
+  <rect x="350.0" y="236.5" width="120.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="350.0" y="236.5" width="40.2" height="4.5" rx="2.3" fill="#635B54"/>
+  <circle cx="510" cy="231.5" r="3.5" fill="#3EB480"/>
+  <circle cx="560" cy="231.5" r="3.5" fill="#3EB480"/>
+  <circle cx="610" cy="231.5" r="3.5" fill="#3EB480"/>
+  <circle cx="660" cy="231.5" r="3.5" fill="#3EB480"/>
+  <line x1="706.5" y1="231.5" x2="713.5" y2="231.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="756.5" y1="231.5" x2="763.5" y2="231.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="806.5" y1="231.5" x2="813.5" y2="231.5" stroke="#3D3632" stroke-width="1.15"/>
+  <circle cx="860" cy="231.5" r="3.5" fill="#3EB480"/>
+  <line x1="906.5" y1="231.5" x2="913.5" y2="231.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="36" y1="250.5" x2="924" y2="250.5" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="272.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B8AFA8">@vue/reactivity</text>
+  <text x="142" y="268" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">0.51×</text>
+  <rect x="142.0" y="274.5" width="88.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="142.0" y="274.5" width="45.2" height="4.5" rx="2.3" fill="#635B54"/>
+  <text x="246" y="268" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">5.01 kB</text>
+  <rect x="246.0" y="274.5" width="88.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="246.0" y="274.5" width="37.4" height="4.5" rx="2.3" fill="#F55344"/>
+  <text x="350" y="268" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">152 B</text>
+  <text x="470" y="268" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#6B635C">89 B alloc</text>
+  <rect x="350.0" y="274.5" width="120.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="350.0" y="274.5" width="69.2" height="4.5" rx="2.3" fill="#635B54"/>
+  <circle cx="510" cy="269.5" r="3.5" fill="#3EB480"/>
+  <path d="M556.9 266.4L563.1 272.6M563.1 266.4L556.9 272.6" stroke="#F55344" stroke-width="1.45" stroke-linecap="round"/>
+  <circle cx="610" cy="269.5" r="3.5" fill="#3EB480"/>
+  <line x1="656.5" y1="269.5" x2="663.5" y2="269.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="706.5" y1="269.5" x2="713.5" y2="269.5" stroke="#3D3632" stroke-width="1.15"/>
+  <circle cx="760" cy="269.5" r="3.5" fill="#3EB480"/>
+  <circle cx="810" cy="269.5" r="3.5" fill="#3EB480"/>
+  <circle cx="860" cy="269.5" r="3.5" fill="#3EB480"/>
+  <circle cx="910" cy="269.5" r="3.5" fill="#3EB480"/>
+  <line x1="36" y1="288.5" x2="924" y2="288.5" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="310.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B8AFA8">mobx</text>
+  <text x="142" y="306" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">0.22×</text>
+  <rect x="142.0" y="312.5" width="88.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="142.0" y="312.5" width="19.0" height="4.5" rx="2.3" fill="#F55344"/>
+  <text x="246" y="306" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">11.79 kB</text>
+  <rect x="246.0" y="312.5" width="88.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="246.0" y="312.5" width="88.0" height="4.5" rx="2.3" fill="#F55344"/>
+  <text x="350" y="306" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">128 B</text>
+  <text x="470" y="306" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#F55344">97.2 kB alloc</text>
+  <rect x="350.0" y="312.5" width="120.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="350.0" y="312.5" width="58.3" height="4.5" rx="2.3" fill="#635B54"/>
+  <circle cx="510" cy="307.5" r="3.5" fill="#3EB480"/>
+  <circle cx="560" cy="307.5" r="3.5" fill="#3EB480"/>
+  <circle cx="610" cy="307.5" r="3.5" fill="#3EB480"/>
+  <circle cx="660" cy="307.5" r="3.5" fill="#3EB480"/>
+  <line x1="706.5" y1="307.5" x2="713.5" y2="307.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="756.5" y1="307.5" x2="763.5" y2="307.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="806.5" y1="307.5" x2="813.5" y2="307.5" stroke="#3D3632" stroke-width="1.15"/>
+  <circle cx="860" cy="307.5" r="3.5" fill="#3EB480"/>
+  <circle cx="910" cy="307.5" r="3.5" fill="#3EB480"/>
+  <line x1="36" y1="326.5" x2="924" y2="326.5" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="348.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B8AFA8">solid-js</text>
+  <text x="142" y="344" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">0.18×</text>
+  <rect x="142.0" y="350.5" width="88.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="142.0" y="350.5" width="15.5" height="4.5" rx="2.3" fill="#F55344"/>
+  <text x="246" y="344" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">2.55 kB</text>
+  <rect x="246.0" y="350.5" width="88.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="246.0" y="350.5" width="19.0" height="4.5" rx="2.3" fill="#635B54"/>
+  <text x="350" y="344" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">264 B</text>
+  <text x="470" y="344" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#F55344">44.7 kB alloc</text>
+  <rect x="350.0" y="350.5" width="120.0" height="4.5" rx="2.3" fill="#231F1D"/><rect x="350.0" y="350.5" width="120.0" height="4.5" rx="2.3" fill="#F55344"/>
+  <path d="M506.9 342.4L513.1 348.6M513.1 342.4L506.9 348.6" stroke="#F55344" stroke-width="1.45" stroke-linecap="round"/>
+  <path d="M556.9 342.4L563.1 348.6M563.1 342.4L556.9 348.6" stroke="#F55344" stroke-width="1.45" stroke-linecap="round"/>
+  <path d="M606.9 342.4L613.1 348.6M613.1 342.4L606.9 348.6" stroke="#F55344" stroke-width="1.45" stroke-linecap="round"/>
+  <circle cx="660" cy="345.5" r="3.5" fill="#3EB480"/>
+  <line x1="706.5" y1="345.5" x2="713.5" y2="345.5" stroke="#3D3632" stroke-width="1.15"/>
+  <circle cx="760" cy="345.5" r="3.5" fill="#3EB480"/>
+  <path d="M806.9 342.4L813.1 348.6M813.1 342.4L806.9 348.6" stroke="#F55344" stroke-width="1.45" stroke-linecap="round"/>
+  <path d="M856.9 342.4L863.1 348.6M863.1 342.4L856.9 348.6" stroke="#F55344" stroke-width="1.45" stroke-linecap="round"/>
+  <circle cx="910" cy="345.5" r="3.5" fill="#3EB480"/>
+
+  <!-- Section 2: Events -->
+  <line x1="36" y1="375" x2="924" y2="375" stroke="#262220" stroke-width="1"/>
+  <text x="36" y="411" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FDF9F5">Events</text>
+  <text x="36" y="435" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">LIBRARY</text>
+  <text x="200" y="435" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">SIZE ↓</text>
+  <text x="264" y="435" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">HEAP ↓</text>
+  <text x="354" y="435" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">EMIT ALLOC ↓</text>
+  <text x="428" y="435" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">EMIT 1 ↓</text>
+  <text x="502" y="435" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">EMIT 5 ↓</text>
+  <text x="576" y="435" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">ON/OFF ↓</text>
+  <line x1="598" y1="426" x2="598" y2="618" stroke="#1D1A18" stroke-width="1"/>
+  <line x1="36" y1="443" x2="924" y2="443" stroke="#262220" stroke-width="1"/>
+  <text x="628" y="435" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">KEYED</text>
+  <text x="684" y="435" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">ONCE</text>
+  <text x="740" y="435" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">WILDCARD</text>
+  <text x="796" y="435" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">DISPOSER</text>
+  <text x="852" y="435" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">SCOPE GC</text>
+  <text x="908" y="435" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" letter-spacing="0.04em" fill="#6B635C">BRIDGE</text>
+  <text x="36" y="466" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FDF9F5">embra<tspan dx="4" font-size="11" font-weight="400" fill="#91877F">event</tspan></text>
+  <text x="200" y="466" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">865 B</text>
+  <text x="264" y="466" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">48 B</text>
+  <text x="354" y="466" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">0 B</text>
+  <text x="428" y="466" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">3.6 ns</text>
+  <text x="502" y="466" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">26.9 ns</text>
+  <text x="576" y="466" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">24.5 ns</text>
+  <line x1="624.5" y1="462.5" x2="631.5" y2="462.5" stroke="#3D3632" stroke-width="1.15"/>
+  <circle cx="684" cy="462.5" r="3.5" fill="#3EB480"/>
+  <line x1="736.5" y1="462.5" x2="743.5" y2="462.5" stroke="#3D3632" stroke-width="1.15"/>
+  <circle cx="796" cy="462.5" r="3.5" fill="#3EB480"/>
+  <circle cx="852" cy="462.5" r="3.5" fill="#3EB480"/>
+  <circle cx="908" cy="462.5" r="3.5" fill="#3EB480"/>
+  <line x1="36" y1="477" x2="924" y2="477" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="494" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FDF9F5">embra<tspan dx="4" font-size="11" font-weight="400" fill="#91877F">emitter</tspan></text>
+  <text x="200" y="494" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">1.13 kB</text>
+  <text x="264" y="494" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">56 B</text>
+  <text x="354" y="494" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">0 B</text>
+  <text x="428" y="494" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">8.6 ns</text>
+  <text x="502" y="494" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">46.8 ns</text>
+  <text x="576" y="494" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">30.7 ns</text>
+  <circle cx="628" cy="490.5" r="3.5" fill="#3EB480"/>
+  <circle cx="684" cy="490.5" r="3.5" fill="#3EB480"/>
+  <circle cx="740" cy="490.5" r="3.5" fill="#3EB480"/>
+  <circle cx="796" cy="490.5" r="3.5" fill="#3EB480"/>
+  <circle cx="852" cy="490.5" r="3.5" fill="#3EB480"/>
+  <circle cx="908" cy="490.5" r="3.5" fill="#3EB480"/>
+  <line x1="36" y1="505" x2="924" y2="505" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="522" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B8AFA8">eventemitter3</text>
+  <text x="200" y="522" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">1.28 kB</text>
+  <text x="264" y="522" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">64 B</text>
+  <text x="354" y="522" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">0 B</text>
+  <text x="428" y="522" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">9.8 ns</text>
+  <text x="502" y="522" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">36.8 ns</text>
+  <text x="576" y="522" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">12.5 ns</text>
+  <circle cx="628" cy="518.5" r="3.5" fill="#3EB480"/>
+  <circle cx="684" cy="518.5" r="3.5" fill="#3EB480"/>
+  <line x1="736.5" y1="518.5" x2="743.5" y2="518.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="792.5" y1="518.5" x2="799.5" y2="518.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="848.5" y1="518.5" x2="855.5" y2="518.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="904.5" y1="518.5" x2="911.5" y2="518.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="36" y1="533" x2="924" y2="533" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="550" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B8AFA8">eventemitter2</text>
+  <text x="200" y="550" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#F55344">5.91 kB</text>
+  <text x="264" y="550" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">112 B</text>
+  <text x="354" y="550" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">88 B</text>
+  <text x="428" y="550" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">10.2 ns</text>
+  <text x="502" y="550" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">47.7 ns</text>
+  <text x="576" y="550" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#F55344">77.6 ns</text>
+  <circle cx="628" cy="546.5" r="3.5" fill="#3EB480"/>
+  <circle cx="684" cy="546.5" r="3.5" fill="#3EB480"/>
+  <circle cx="740" cy="546.5" r="3.5" fill="#3EB480"/>
+  <circle cx="796" cy="546.5" r="3.5" fill="#3EB480"/>
+  <line x1="848.5" y1="546.5" x2="855.5" y2="546.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="904.5" y1="546.5" x2="911.5" y2="546.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="36" y1="561" x2="924" y2="561" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="578" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B8AFA8">mitt</text>
+  <text x="200" y="578" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">195 B</text>
+  <text x="264" y="578" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#F55344">472 B</text>
+  <text x="354" y="578" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#F55344">512 B</text>
+  <text x="428" y="578" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#F55344">28.4 ns</text>
+  <text x="502" y="578" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">58.0 ns</text>
+  <text x="576" y="578" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#F55344">46.8 ns</text>
+  <circle cx="628" cy="574.5" r="3.5" fill="#3EB480"/>
+  <line x1="680.5" y1="574.5" x2="687.5" y2="574.5" stroke="#3D3632" stroke-width="1.15"/>
+  <circle cx="740" cy="574.5" r="3.5" fill="#3EB480"/>
+  <line x1="792.5" y1="574.5" x2="799.5" y2="574.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="848.5" y1="574.5" x2="855.5" y2="574.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="904.5" y1="574.5" x2="911.5" y2="574.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="36" y1="590" x2="924" y2="590" stroke="#262220" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="36" y="612" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6B635C">EventTarget (ref)</text>
+  <text x="200" y="612" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#6B635C">0 B</text>
+  <text x="264" y="612" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#6B635C">424 B</text>
+  <text x="354" y="612" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#6B635C">688 B</text>
+  <text x="428" y="612" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#6B635C">42.3 ns</text>
+  <text x="502" y="612" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#6B635C">86.6 ns</text>
+  <text x="576" y="612" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#6B635C">81.9 ns</text>
+  <circle cx="628" cy="608.5" r="3.5" fill="#3EB480"/>
+  <circle cx="684" cy="608.5" r="3.5" fill="#3EB480"/>
+  <line x1="736.5" y1="608.5" x2="743.5" y2="608.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="792.5" y1="608.5" x2="799.5" y2="608.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="848.5" y1="608.5" x2="855.5" y2="608.5" stroke="#3D3632" stroke-width="1.15"/>
+  <line x1="904.5" y1="608.5" x2="911.5" y2="608.5" stroke="#3D3632" stroke-width="1.15"/>
+
+  <!-- Section 3: Browser DOM -->
+  <line x1="36" y1="630" x2="924" y2="630" stroke="#262220" stroke-width="1"/>
+  <text x="36" y="666" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FDF9F5">DOM<tspan dx="7" font-size="10.5" font-weight="400" fill="#6B635C">1,000 × 6-col rows</tspan></text>
+  <text x="924" y="666" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#6B635C">Includes style and layout</text>
+  <text x="36" y="690" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">LIBRARY</text>
+  <text x="152" y="690" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">MODEL</text>
+  <text x="342" y="690" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">APP SIZE ↓</text>
+  <text x="432" y="690" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">HEAP ↓</text>
+  <text x="526" y="690" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">MOUNT ↓</text>
+  <text x="614" y="690" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">LEAF 500 ↓</text>
+  <text x="704" y="690" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">BCAST 1K ↓</text>
+  <text x="796" y="690" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">SWAP ↓</text>
+  <text x="896" y="690" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.05em" fill="#6B635C">KEEP FOCUS</text>
+  <line x1="36" y1="698" x2="924" y2="698" stroke="#262220" stroke-width="1"/>
+  <text x="36" y="721" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FDF9F5">embra/dom</text>
+  <text x="152" y="721" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B635C">Direct, no compiler</text>
+  <text x="342" y="721" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">5.94 kB</text>
+  <text x="432" y="721" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">1.20 MB</text>
+  <text x="526" y="721" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">52.24 ms</text>
+  <text x="614" y="721" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">11.74 ms</text>
+  <text x="704" y="721" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">15.95 ms</text>
+  <text x="796" y="721" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">4.22 ms</text>
+  <circle cx="896" cy="717.5" r="3.5" fill="#3EB480"/>
+  <line x1="36" y1="732" x2="924" y2="732" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="749" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B8AFA8">solid-js/web</text>
+  <text x="152" y="749" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B635C">Direct, compiled</text>
+  <text x="342" y="749" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">5.59 kB</text>
+  <text x="432" y="749" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">1.18 MB</text>
+  <text x="526" y="749" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">50.80 ms</text>
+  <text x="614" y="749" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">11.63 ms</text>
+  <text x="704" y="749" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">15.57 ms</text>
+  <text x="796" y="749" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">4.17 ms</text>
+  <path d="M892.9 742.4L899.1 748.6M899.1 742.4L892.9 748.6" stroke="#F55344" stroke-width="1.45" stroke-linecap="round"/>
+  <line x1="36" y1="760" x2="924" y2="760" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="777" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B8AFA8">preact + signals</text>
+  <text x="152" y="777" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B635C">VDOM + signals</text>
+  <text x="342" y="777" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">8.42 kB</text>
+  <text x="432" y="777" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#F55344">6.20 MB</text>
+  <text x="526" y="777" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">60.97 ms</text>
+  <text x="614" y="777" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">11.72 ms</text>
+  <text x="704" y="777" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">16.84 ms</text>
+  <text x="796" y="777" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">9.68 ms</text>
+  <circle cx="896" cy="773.5" r="3.5" fill="#3EB480"/>
+  <line x1="36" y1="788" x2="924" y2="788" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="805" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B8AFA8">vue</text>
+  <text x="152" y="805" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B635C">VDOM, compiled</text>
+  <text x="342" y="805" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#F55344">22.83 kB</text>
+  <text x="432" y="805" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">2.01 MB</text>
+  <text x="526" y="805" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">51.90 ms</text>
+  <text x="614" y="805" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">11.63 ms</text>
+  <text x="704" y="805" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">16.24 ms</text>
+  <text x="796" y="805" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#3EB480">4.40 ms</text>
+  <path d="M892.9 798.4L899.1 804.6M899.1 798.4L892.9 804.6" stroke="#F55344" stroke-width="1.45" stroke-linecap="round"/>
+  <line x1="36" y1="816" x2="924" y2="816" stroke="#1D1A18" stroke-width="1"/>
+  <text x="36" y="833" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#B8AFA8">react</text>
+  <text x="152" y="833" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B635C">VDOM</text>
+  <text x="342" y="833" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#F55344">67.58 kB</text>
+  <text x="432" y="833" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#F55344">5.79 MB</text>
+  <text x="526" y="833" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">55.75 ms</text>
+  <text x="614" y="833" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">13.20 ms</text>
+  <text x="704" y="833" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#91877F">17.94 ms</text>
+  <text x="796" y="833" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="400" fill="#F55344">54.47 ms</text>
+  <path d="M892.9 826.4L899.1 832.6M899.1 826.4L892.9 832.6" stroke="#F55344" stroke-width="1.45" stroke-linecap="round"/>
+  <line x1="36" y1="845" x2="924" y2="845" stroke="#262220" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="36" y="867" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6B635C">vanilla (ref)</text>
+  <text x="152" y="867" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" fill="#6B635C">Raw DOM floor</text>
+  <text x="342" y="867" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#6B635C">0.74 kB</text>
+  <text x="432" y="867" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#6B635C">0.28 MB</text>
+  <text x="526" y="867" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#6B635C">50.97 ms</text>
+  <text x="614" y="867" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#6B635C">10.54 ms</text>
+  <text x="704" y="867" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#6B635C">15.26 ms</text>
+  <text x="796" y="867" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#6B635C">3.60 ms</text>
+  <line x1="892.5" y1="863.5" x2="899.5" y2="863.5" stroke="#3D3632" stroke-width="1.15"/>
+
+  <!-- Footer -->
+  <line x1="36" y1="885" x2="924" y2="885" stroke="#262220" stroke-width="1"/>
+  <text x="36" y="906" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#6B635C">Node v24.15.0, Chromium 159, Apple M1 Pro</text>
+  <g transform="translate(804, 897) scale(0.6875)">
+    <path fill="#6B635C" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+  </g>
+  <text x="924" y="906" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#6B635C">embrajs/benchmarks</text>
+</svg>

@@ -1,0 +1,166 @@
+---
+import BrandMark from "../components/BrandMark.astro";
+import UsageTabs from "../components/UsageTabs.astro";
+import { ECOSYSTEM_PACKAGES, OVERVIEW_ITEMS } from "../data/home";
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout>
+  <section class="hero">
+    <div class="shell hero-inner">
+      <h1 class="hero-title">A reactive foundation for AI agents to build reliable software</h1>
+      <p class="hero-lead">
+        Explicit lifecycle scopes, lazy signals, native DOM views, and deterministic leak checks
+        across browsers, Node, Workers, and React.
+      </p>
+
+      <div class="hero-actions">
+        <div class="install-box">
+          <code class="install-cmd">
+            <span class="install-prompt" aria-hidden="true">$</span>
+            <span>npm add embra</span>
+          </code>
+          <button type="button" class="copy-btn" data-copy-text="npm add embra">Copy</button>
+        </div>
+        <a class="hero-btn" href="/embra/">Read Docs</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="overview">
+    <div class="shell">
+      <h2 class="section-title">Overview</h2>
+      <div class="grid-2 overview-grid">
+        {OVERVIEW_ITEMS.map((item) => (
+          <div class="overview-cell">
+            <div class="overview-head">
+              <BrandMark name={item.icon} size={18} />
+              <h3 class="overview-title">{item.title}</h3>
+            </div>
+            <p class="overview-desc">{item.detail}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="usage">
+    <div class="shell">
+      <h2 class="section-title">Usage</h2>
+      <UsageTabs />
+    </div>
+  </section>
+
+  <section class="band" id="benchmarks">
+    <div class="shell">
+      <h2 class="section-title">Benchmarks</h2>
+      <p class="section-lead">
+        Throughput, production gzip size, retained heap, steady-state allocations, and live
+        capability checks across reactivity, events, and DOM. Full tables and methodology in{" "}
+        <a class="inline-link" href="https://github.com/embrajs/benchmarks" rel="noreferrer">
+          embrajs/benchmarks
+        </a
+        >.
+      </p>
+
+      <div class="benchmark-scroll">
+        <img
+          src="/embra-benchmarks.svg"
+          alt="Reactivity, Events, and DOM Benchmarks for embra comparing propagation speed, bundle size, memory, and capabilities"
+          width="960"
+          height="922"
+          loading="lazy"
+        >
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="ecosystem">
+    <div class="shell">
+      <h2 class="section-title">Ecosystem</h2>
+      <p class="section-lead">
+        One zero-dependency runtime at the base. Domain packages peer-depend on{" "}
+        <code>embra</code>{" "}and evolve independently.
+      </p>
+
+      <div class="pkg-table">
+        {ECOSYSTEM_PACKAGES.map((pkg) => (
+          <div class="pkg-row">
+            <div class="pkg-id">
+              <BrandMark name={pkg.icon} size={18} />
+              <span class="pkg-name">{pkg.name}</span>
+            </div>
+
+            <p class="pkg-desc">{pkg.summary}</p>
+
+            <div class="pkg-links">
+              {pkg.docsHref && (
+                <a class="pkg-link" href={pkg.docsHref}>
+                  Docs
+                </a>
+              )}
+              <a class="pkg-link" href={pkg.repoHref} rel="noreferrer">
+                GitHub
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="agents">
+    <div class="shell">
+      <h2 class="section-title">For AI Agents</h2>
+      <div class="grid-2 agent-grid">
+        <div class="agent-cell">
+          <div class="agent-info">
+            <div class="agent-title">Agent skill</div>
+            <code class="agent-cmd">npx skills add embrajs/embra</code>
+          </div>
+          <button type="button" class="copy-btn" data-copy-text="npx skills add embrajs/embra">
+            Copy
+          </button>
+        </div>
+
+        <div class="agent-cell">
+          <div class="agent-info">
+            <div class="agent-title">Plain-text index</div>
+            <code class="agent-cmd">/embra/llms.txt</code>
+          </div>
+          <a class="copy-btn" href="/embra/llms.txt">Open</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+  const resetTimers = new WeakMap<HTMLButtonElement, number>();
+
+  document.addEventListener("click", async (ev) => {
+    const btn =
+      ev.target instanceof Element
+        ? ev.target.closest<HTMLButtonElement>("button[data-copy-text]")
+        : null;
+    const text = btn?.dataset.copyText;
+    if (!btn || !text || !navigator.clipboard?.writeText) return;
+
+    try {
+      await navigator.clipboard.writeText(text);
+      const pending = resetTimers.get(btn);
+      if (pending !== undefined) window.clearTimeout(pending);
+
+      btn.dataset.copied = "true";
+      btn.textContent = "Copied";
+      resetTimers.set(
+        btn,
+        window.setTimeout(() => {
+          delete btn.dataset.copied;
+          btn.textContent = "Copy";
+          resetTimers.delete(btn);
+        }, 1400),
+      );
+    } catch {}
+  });
+  </script>
+</BaseLayout>

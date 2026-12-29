@@ -1,0 +1,127 @@
+---
+import { Code } from "astro:components";
+import type { ComponentProps } from "astro/types";
+import { USAGE_TABS } from "../data/home";
+
+const SHIKI_THEME: NonNullable<ComponentProps<typeof Code>["theme"]> = {
+  name: "embra-dark",
+  type: "dark",
+  colors: {
+    "editor.background": "#1B1816",
+    "editor.foreground": "#FDF9F5",
+  },
+  tokenColors: [
+    {
+      scope: ["comment", "punctuation.definition.comment"],
+      settings: { foreground: "#787069" },
+    },
+    {
+      scope: ["keyword", "storage.type", "storage.modifier", "keyword.operator.expression"],
+      settings: { foreground: "#FF6B42" },
+    },
+    {
+      scope: ["string", "string.template", "punctuation.definition.string"],
+      settings: { foreground: "#CFC6BF" },
+    },
+    {
+      scope: ["constant.numeric", "constant.language"],
+      settings: { foreground: "#F3A384" },
+    },
+    {
+      scope: ["entity.name.function", "support.function", "entity.name.type", "support.type"],
+      settings: { foreground: "#FDF9F5" },
+    },
+    {
+      scope: ["punctuation", "meta.brace", "keyword.operator"],
+      settings: { foreground: "#8A817A" },
+    },
+  ],
+};
+---
+
+<div data-usage-tabs>
+  <div class="tab-bar" role="tablist" aria-label="embra usage">
+    {USAGE_TABS.map((entry, idx) => (
+      <button
+        type="button"
+        class="tab-btn"
+        role="tab"
+        id={`tab-${entry.id}`}
+        aria-selected={idx === 0 ? "true" : "false"}
+        aria-controls={`panel-${entry.id}`}
+        tabindex={idx === 0 ? 0 : -1}
+        data-tab-target={entry.id}
+      >
+        {entry.subpath}
+      </button>
+    ))}
+  </div>
+
+  {USAGE_TABS.map((entry, idx) => (
+    <div
+      class="tab-panel"
+      role="tabpanel"
+      id={`panel-${entry.id}`}
+      aria-labelledby={`tab-${entry.id}`}
+      hidden={idx !== 0}
+      data-tab-panel={entry.id}
+    >
+      <p class="tab-summary">{entry.summary}</p>
+      <div class="code-frame">
+        <div class="code-head">
+          <span>{entry.subpath}</span>
+          <div class="code-head-actions">
+            <a class="code-doc-link" href={entry.docsHref}>
+              API Reference
+            </a>
+            <button type="button" class="copy-btn" data-copy-text={entry.code}>
+              Copy
+            </button>
+          </div>
+        </div>
+        <div class="code-scroll">
+          <Code code={entry.code} lang={entry.lang} theme={SHIKI_THEME} />
+        </div>
+      </div>
+    </div>
+  ))}
+</div>
+
+<script>
+for (const root of document.querySelectorAll<HTMLElement>("[data-usage-tabs]")) {
+  const tabs = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-tab-target]"));
+  const panels = Array.from(root.querySelectorAll<HTMLElement>("[data-tab-panel]"));
+
+  const activate = (id: string, focus: boolean) => {
+    for (const tab of tabs) {
+      const selected = tab.dataset.tabTarget === id;
+      tab.setAttribute("aria-selected", String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      if (selected && focus) tab.focus();
+    }
+    for (const panel of panels) {
+      panel.hidden = panel.dataset.tabPanel !== id;
+    }
+  };
+
+  for (const [i, tab] of tabs.entries()) {
+    tab.addEventListener("click", () => {
+      const id = tab.dataset.tabTarget;
+      if (id) activate(id, false);
+    });
+
+    tab.addEventListener("keydown", (ev) => {
+      let next = -1;
+      if (ev.key === "ArrowRight") next = (i + 1) % tabs.length;
+      else if (ev.key === "ArrowLeft") next = (i - 1 + tabs.length) % tabs.length;
+      else if (ev.key === "Home") next = 0;
+      else if (ev.key === "End") next = tabs.length - 1;
+      if (next < 0) return;
+
+      ev.preventDefault();
+      const id = tabs[next]?.dataset.tabTarget;
+      if (id) activate(id, true);
+    });
+  }
+}
+</script>

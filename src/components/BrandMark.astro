@@ -1,0 +1,15 @@
+---
+import { BRAND_ICONS, type BrandIconName } from "../data/icons";
+
+interface Props {
+  name: BrandIconName;
+  size?: number;
+}
+
+const { name, size = 18 } = Astro.props;
+const icon = BRAND_ICONS[name];
+---
+
+<svg class="brand-mark" width={size} height={size} viewBox="0 0 100 100" aria-hidden="true">
+  <path fill="#FB4A1B" fill-rule={"fillRule" in icon ? icon.fillRule : undefined} d={icon.path} />
+</svg>

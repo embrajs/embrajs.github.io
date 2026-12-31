@@ -10,8 +10,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     <div class="shell hero-inner">
       <h1 class="hero-title">A reactive foundation for AI agents to build reliable software</h1>
       <p class="hero-lead">
-        Explicit lifecycle scopes, lazy signals, native DOM views, and deterministic leak checks
-        across browsers, Node, Workers, and React.
+        Fine-grained reactivity with explicit lifecycles for traceable, verifiable state and UI.
       </p>
 
       <div class="hero-actions">
@@ -55,8 +54,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     <div class="shell">
       <h2 class="section-title">Benchmarks</h2>
       <p class="section-lead">
-        Throughput, production gzip size, retained heap, steady-state allocations, and live
-        capability checks across reactivity, events, and DOM. Full tables and methodology in{" "}
+        Compare speed, bundle size, memory usage, and verified capabilities across reactivity,
+        events, and DOM. Full results and methodology are in{" "}
         <a class="inline-link" href="https://github.com/embrajs/benchmarks" rel="noreferrer">
           embrajs/benchmarks
         </a
@@ -66,7 +65,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       <div class="benchmark-scroll">
         <img
           src="/benchmarks/embra-benchmarks.svg"
-          alt="Reactivity, Events, and DOM Benchmarks for embra comparing propagation speed, bundle size, memory, and capabilities"
+          alt="Reactivity, Events, and DOM Benchmarks for embra comparing speed, bundle size, memory, and capabilities"
           width="960"
           height="922"
           loading="lazy"
@@ -79,8 +78,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     <div class="shell">
       <h2 class="section-title">Ecosystem</h2>
       <p class="section-lead">
-        One zero-dependency runtime at the base. Domain packages peer-depend on{" "}
-        <code>embra</code>{" "}and evolve independently.
+        One zero-dependency core at the base, with companion packages built on{" "}
+        <code>embra</code>{" "}to add as needed.
       </p>
 
       <div class="pkg-table">
@@ -125,7 +124,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
         <div class="agent-cell">
           <div class="agent-info">
-            <div class="agent-title">Plain-text index</div>
+            <div class="agent-title">LLM docs index</div>
             <code class="agent-cmd">/embra/llms.txt</code>
           </div>
           <a class="copy-btn" href="/embra/llms.txt">Open</a>

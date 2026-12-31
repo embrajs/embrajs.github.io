@@ -26,27 +26,27 @@ export interface EcosystemPackage {
 export const OVERVIEW_ITEMS: readonly OverviewItem[] = [
   {
     icon: "disposable",
-    title: "Explicit lifecycle scopes",
+    title: "Predictable cleanup with scopes",
     detail:
-      "Group signals, timers, listeners, and views into composable scopes with deterministic LIFO teardown and type-level ownership.",
+      "Tie timers, listeners, signals, and views to a scope so everything cleans up together when a screen or task finishes.",
   },
   {
     icon: "reactivity",
-    title: "Reactivity without proxy magic",
+    title: "Explicit signals and events",
     detail:
-      "Keep state explicit in plain TypeScript with read-only and writable signals, lazy derivations, collections, and typed events.",
+      "Update only what changed with signals and typed events. Every dependency stays visible in code, with no hidden proxies.",
   },
   {
     icon: "dom",
-    title: "Native DOM views and React bridge",
+    title: "Direct DOM views and React support",
     detail:
-      "Build real HTML and SVG trees with scoped bindings and keyed reconciliation, or bind the same stores directly to React.",
+      "Build real HTML and SVG directly without a virtual DOM, or use the same state in React with hooks.",
   },
   {
     icon: "devtools",
-    title: "Deterministic tracing and leak checks",
+    title: "Built-in tracing and leak checks",
     detail:
-      "Inspect scope trees and dependency graphs, record plain-text timelines, and catch leaks in tests with zero production cost.",
+      "Trace state updates in readable plain text and catch leaks automatically in tests, with zero overhead in production.",
   },
 ];
 
@@ -55,7 +55,7 @@ export const USAGE_TABS: readonly UsageTab[] = [
     id: "core",
     subpath: "embra",
     summary:
-      "Runtime-agnostic scopes, lazy signals, typed events, and reactive collections that run identically across browsers, Node, and Workers.",
+      "Write state, events, and cleanup once, and run the same code across browsers, Node, and Workers.",
     lang: "ts",
     docsHref: "/embra/modules/index.html",
     code: `import { batch, derived, emitter, remit, scope, timeout, watch, writable } from "embra";
@@ -79,13 +79,13 @@ batch(() => {
   last$.set("Hopper");
 });
 
-s.dispose(); // LIFO teardown of signals, watchers, timers, and listeners`,
+s.dispose(); // Cleans up signals, watchers, timers, and listeners in reverse order`,
   },
   {
     id: "dom",
     subpath: "embra/dom",
     summary:
-      "Native HTML and SVG views with scoped bindings, keyed list reconciliation, and incremental enhancement for existing SSR or Web Component DOM.",
+      "Build HTML and SVG views that update the DOM directly, or enhance existing SSR pages and Web Components.",
     lang: "ts",
     docsHref: "/embra/modules/dom.html",
     code: `import { derived, writable } from "embra";
@@ -128,7 +128,7 @@ const unmount = mount(document.body, TaskList([{ id: 1, title: "Ship embra" }]))
     id: "react",
     subpath: "embra/react",
     summary:
-      "Optional React 18+ hooks and isolated <Reactive> boundaries for sharing runtime-agnostic embra stores with React trees.",
+      "Use signals directly in React 18+ with hooks, or wrap JSX in <Reactive> to re-render only what changed.",
     lang: "tsx",
     docsHref: "/embra/modules/react.html",
     code: `import { derived, writable } from "embra";
@@ -143,7 +143,7 @@ export function Counter() {
 }
 
 export function IsolatedReadout() {
-  // Only this boundary re-renders when doubled$ changes
+  // Only this part re-renders when doubled$ changes
   return <Reactive>{() => <span>Doubled: {doubled$.value}</span>}</Reactive>;
 }`,
   },
@@ -151,7 +151,7 @@ export function IsolatedReadout() {
     id: "debug",
     subpath: "embra/debug",
     summary:
-      "Inspect scope ownership trees and reactive graphs, record plain-text propagation timelines, and catch leaks in tests with zero production footprint.",
+      "Inspect active scopes, record readable update traces, and catch resource leaks directly in tests.",
     lang: "ts",
     docsHref: "/embra/modules/debug.html",
     code: `import { derived, flush, scope, writable } from "embra";
@@ -180,35 +180,35 @@ export const ECOSYSTEM_PACKAGES: readonly EcosystemPackage[] = [
   {
     name: "embra",
     icon: "embra",
-    summary: "Core reactive runtime with explicit scopes, events, and DOM views.",
+    summary: "Core reactive state, scoped cleanup, DOM views, and React hooks.",
     docsHref: "/embra/",
     repoHref: "https://github.com/embrajs/embra",
   },
   {
     name: "@embra/i18n",
     icon: "i18n",
-    summary: "Reactive and static internationalization for Vanilla, React, and Astro.",
+    summary: "Live or static translations for JavaScript, React, and Astro.",
     docsHref: "/i18n/",
     repoHref: "https://github.com/embrajs/i18n",
   },
   {
     name: "@embra/ui",
     icon: "ui",
-    summary: "Virtualized lists, split views, overlays, and semantic CSS controls.",
+    summary: "Virtual lists, split layouts, overlays, and UI primitives for complex interfaces.",
     docsHref: "/ui/",
     repoHref: "https://github.com/embrajs/ui",
   },
   {
     name: "@embra/stage",
     icon: "stage",
-    summary: "Isolated component workbench for developing and verifying UI.",
+    summary: "Isolated workbench for building, previewing, and verifying UI components.",
     docsHref: "/stage/",
     repoHref: "https://github.com/embrajs/stage",
   },
   {
     name: "@embra/devtools",
     icon: "devtools",
-    summary: "Visual inspector for scope trees and reactive dependency graphs.",
+    summary: "Visual inspector for live scopes, signals, and state dependencies.",
     repoHref: "https://github.com/embrajs/devtools",
   },
 ];
